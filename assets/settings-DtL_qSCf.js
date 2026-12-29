@@ -1,0 +1,1 @@
+const e="downhill.sound",n=new Set;let t=!0;try{t=localStorage.getItem(e)!=="off"}catch{}const r=()=>t;function s(o){if(o!==t){t=o;try{localStorage.setItem(e,t?"on":"off")}catch{}for(const c of n)c(t)}}function d(o){return n.add(o),()=>{n.delete(o)}}export{r as isSoundOn,d as onSoundChange,s as setSound};
